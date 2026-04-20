@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#0E7A6D</color>
+    <color name="primaryDarkColor">#0A5A51</color>
+    <color name="accentColor">#F08A24</color>
+    <color name="surfaceColor">#EEF3F1</color>
+    <color name="panelColor">#FFFFFFFF</color>
+    <color name="panelStroke">#D2DCD8</color>
+    <color name="inputBackground">#FAFDFC</color>
+    <color name="inputStroke">#A9BCB7</color>
+    <color name="gridSurface">#F7FAFA</color>
+    <color name="textPrimary">#1D2A2A</color>
+    <color name="textSecondary">#4E6360</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

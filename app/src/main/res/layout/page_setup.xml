@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pageSetup"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_panel"
+        android:padding="14dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Room setup"
+            android:textColor="@color/textPrimary"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="4dp"
+            android:text="Enter room size, then face the direction you want to treat as north when you reach the map page."
+            android:textColor="@color/textSecondary" />
+
+        <EditText
+            android:id="@+id/inputRoomName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input"
+            android:hint="Room name"
+            android:inputType="text"
+            android:textColor="@color/textPrimary"
+            android:textColorHint="@color/textSecondary"
+            android:text="Room1" />
+
+        <EditText
+            android:id="@+id/inputRoomWidth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_input"
+            android:hint="Room width in meters"
+            android:inputType="numberDecimal"
+            android:textColor="@color/textPrimary"
+            android:textColorHint="@color/textSecondary"
+            android:text="10" />
+
+        <EditText
+            android:id="@+id/inputRoomHeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_input"
+            android:hint="Room height in meters"
+            android:inputType="numberDecimal"
+            android:textColor="@color/textPrimary"
+            android:textColorHint="@color/textSecondary"
+            android:text="10" />
+
+        <EditText
+            android:id="@+id/inputStepLength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_input"
+            android:hint="Step length in meters"
+            android:inputType="numberDecimal"
+            android:textColor="@color/textPrimary"
+            android:textColorHint="@color/textSecondary"
+            android:text="0.70" />
+
+        <Button
+            android:id="@+id/btnApplyRoom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Apply and open map" />
+    </LinearLayout>
+</ScrollView>

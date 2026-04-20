@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pageMap"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:visibility="gone">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_panel"
+                android:padding="12dp">
+
+                <TextView
+                    android:id="@+id/txtStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="XY: 0.00 m, 0.00 m"
+                    android:textColor="@color/textPrimary"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtPoints"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Points: 0"
+                    android:textColor="@color/textSecondary" />
+
+                <TextView
+                    android:id="@+id/txtHeading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Heading: -- deg"
+                    android:textColor="@color/textPrimary"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtSensorSteps"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Pending steps: 0"
+                    android:textColor="@color/textSecondary" />
+
+                <TextView
+                    android:id="@+id/txtHeadingDetail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Raw -- deg | Offset 0 deg | Unknown"
+                    android:textColor="@color/textSecondary" />
+
+                <TextView
+                    android:id="@+id/txtTrackingMode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Tracking: Free heading"
+                    android:textColor="@color/textSecondary" />
+
+                <CheckBox
+                    android:id="@+id/chkAutoTrack"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Auto track" />
+
+                <CheckBox
+                    android:id="@+id/chkAutoRecord"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Record each step" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_panel"
+                android:padding="8dp">
+
+                <Button android:id="@+id/btnSetHeading" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Set Facing as North" />
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+                    <Button android:id="@+id/btnHeadingMinus" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="-5 deg" />
+                    <Button android:id="@+id/btnHeadingPlus" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:text="+5 deg" />
+                    <Button android:id="@+id/btnClearHeading" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:text="Reset" />
+                </LinearLayout>
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+                    <Button android:id="@+id/btnFreeHeading" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Free" />
+                    <Button android:id="@+id/btnLockHeading" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:text="Lock Straight" />
+                    <Button android:id="@+id/btnSnapHeading" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:text="Corridor Snap" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_panel"
+                android:padding="8dp">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <Button android:id="@+id/btnWifiLayer" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="WiFi" />
+                    <Button android:id="@+id/btnLteLayer" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:text="LTE" />
+                    <Button android:id="@+id/btnNrLayer" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:text="5G" />
+                </LinearLayout>
+                <TextView
+                    android:id="@+id/txtLayer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Layer: WIFI"
+                    android:textColor="@color/textSecondary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_panel"
+                android:padding="8dp">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <Button android:id="@+id/btnNorth" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="40dp" android:paddingVertical="6dp" android:text="N" android:textSize="12sp" />
+                    <Button android:id="@+id/btnSouth" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:minHeight="40dp" android:paddingVertical="6dp" android:text="S" android:textSize="12sp" />
+                    <Button android:id="@+id/btnWest" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:minHeight="40dp" android:paddingVertical="6dp" android:text="W" android:textSize="12sp" />
+                    <Button android:id="@+id/btnEast" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:minHeight="40dp" android:paddingVertical="6dp" android:text="E" android:textSize="12sp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+                    <Button android:id="@+id/btnResetPosition" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Zero" />
+                    <Button android:id="@+id/btnRecord" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:text="Record" />
+                    <Button android:id="@+id/btnResetSteps" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:text="Reset steps" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <com.manit.indoor.rfmapper.ui.GridView
+        android:id="@+id/gridView"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="8dp"
+        android:layout_weight="1.25"
+        android:background="@drawable/bg_grid_surface" />
+</LinearLayout>
